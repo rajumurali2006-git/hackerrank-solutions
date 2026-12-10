@@ -6,7 +6,7 @@
 # Platform    HackerRank
 # Language    python3
 # Status      Accepted
-# Submitted   2026-12-10, 02:26 p.m.
+# Submitted   2026-12-10, 02:46 p.m.
 # ──────────────────────────────────────────────────
 
 n = int(input())
