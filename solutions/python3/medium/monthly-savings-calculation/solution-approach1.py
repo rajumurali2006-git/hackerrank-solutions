@@ -6,7 +6,7 @@
 # Platform    HackerRank
 # Language    python3
 # Status      Accepted
-# Submitted   2026-12-11, 03:45 p.m.
+# Submitted   2026-12-11, 03:46 p.m.
 # ──────────────────────────────────────────────────
 
 salary, rent, food, transport = map(int, input().split())
